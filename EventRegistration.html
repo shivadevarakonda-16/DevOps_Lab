@@ -34,8 +34,8 @@
 <script>
     let n = document.getElementById("eventReg");
     n.addEventListener("submit", function(e) {
-        let name = document.getElementById("username");
-        alert("registration successful"+ name);
+        let name = document.getElementById("username").value;
+        alert("registration successfull:  "+ name);
         this.reset();
     })
 </script>
