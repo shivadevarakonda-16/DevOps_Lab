@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration</title>
+    <style>
+        body {
+            background-color: cadetblue;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        button{
+            color: #000;
+            background-color: azure;
+        }
+    </style>
+</head>
+<body>
+    <h3>Event Registration</h3><br><br>
+    <form onsubmit="" id="eventReg">
+        UserName: <input type="text" name="username" id="username"><br><br>
+        Email: <input type="text" name="email" id="email"><br><br>
+        Gender: <select name="gener" id="gender">
+                    <option value="male" name="gender">male</option>
+                    <option value="female" name="gender">female</option>
+                </select><br><br>
+        password: <input type="text" name="pass" id="pass"><br><br>
+        confirm password: <input type="text" name="cpass" id="cpass"><br><br>
+        mobileNo: <input type="text" name="mobile" id="mobile"><br><br>
+
+        <button type="submit">register</button>
+    </form>
+</body>
+<script>
+    let n = document.getElementById("eventReg");
+    n.addEventListener("submit", function(e) {
+        let name = document.getElementById("username");
+        alert("registration successful"+ name);
+        this.reset();
+    })
+</script>
+</html>
